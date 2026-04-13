@@ -689,7 +689,8 @@ app.post('/picture_profile',upload.single("image"),async(req,res)=>{
     }
 });
 
-const port = process.env.PORT || 3000;
-app.listen(port, () => {
-    console.log(`Serving on port ${port}`);
-})
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log(`Serving on port ${PORT}`);
+});
